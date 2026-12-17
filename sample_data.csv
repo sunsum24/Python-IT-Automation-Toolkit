@@ -1,0 +1,51 @@
+Employee_ID,Full_Name,Department,Job_Title,Email,Location,Access_Level,Account_Status,Hire_Date
+1001,Prince Kwabena Yeboah,Cybersecurity,Security Analyst,kat.skyjunior@gmail.com,Milan,Admin,Active,2025-01-15
+1002,Mario Rossi,Finance,Senior Accountant,mario.rossi@company.it,Milan,Standard,Active,2021-03-10
+1003,Elena Bianchi,IT Support,Systems Administrator,elena.bianchi@company.it,Milan,Admin,Active,2020-06-22
+1004,Luca Ferrari,Human Resources,HR Manager,luca.ferrari@company.it,Rome,Restricted,Active,2019-11-05
+1005,Giulia Romano,Marketing,Digital Strategist,giulia.romano@company.it,Milan,Standard,Active,2022-02-14
+1006,Marco Esposito,Engineering,DevOps Engineer,marco.esposito@company.it,Turin,Admin,Active,2021-08-19
+1007,Sofia Ricci,Cybersecurity,Pentest Analyst,sofia.ricci@company.it,Milan,Restricted,Active,2023-04-01
+1008,Alessandro Marino,IT Support,Helpdesk Technician,alessandro.marino@company.it,Naples,Standard,Active,2022-09-12
+1009,Francesca Greco,Finance,Payroll Specialist,francesca.greco@company.it,Rome,Restricted,Active,2020-01-30
+1010,Matteo Bruno,Operations,Logistics Coordinator,matteo.bruno@company.it,Milan,Standard,Suspended,2018-07-11
+1011,Chiara Gallo,Legal,Compliance Officer,chiara.gallo@company.it,Milan,Restricted,Active,2019-05-25
+1012,Davide Conti,Engineering,Backend Developer,davide.conti@company.it,Turin,Standard,Active,2022-11-03
+1013,Valentina De Luca,Marketing,Content Lead,valentina.deluca@company.it,Milan,Standard,Active,2021-10-17
+1014,Simone Mancini,IT Support,Network Technician,simone.mancini@company.it,Milan,Admin,Active,2023-01-09
+1015,Federica Costa,Human Resources,Recruiter,federica.costa@company.it,Rome,Standard,Active,2022-06-28
+1016,Andrea Giordano,Cybersecurity,Incident Responder,andrea.giordano@company.it,Milan,Admin,Active,2020-12-01
+1017,Martina Rizzo,Finance,Accounts Payable,martina.rizzo@company.it,Milan,Standard,Active,2021-04-19
+1018,Stefano Lombardi,Engineering,Frontend Developer,stefano.lombardi@company.it,Turin,Standard,Active,2022-08-08
+1019,Elisa Moretti,Operations,Project Coordinator,elisa.moretti@company.it,Milan,Standard,Active,2023-03-15
+1020,Giacomo Barbieri,IT Support,Infrastructure Engineer,giacomo.barbieri@company.it,Milan,Admin,Active,2019-09-23
+1021,Arianna Fontana,Marketing,Brand Manager,arianna.fontana@company.it,Milan,Standard,Active,2020-05-07
+1022,Filippo Santoro,Legal,Contract Specialist,filippo.santoro@company.it,Rome,Restricted,Active,2021-07-14
+1023,Camilla Mariani,Cybersecurity,GRC Analyst,camilla.mariani@company.it,Milan,Restricted,Active,2024-02-01
+1024,Nicolo Rinaldi,Engineering,Security Engineer,nicolo.rinaldi@company.it,Turin,Admin,Active,2023-10-22
+1025,Beatrice Caruso,Human Resources,Training Lead,beatrice.caruso@company.it,Rome,Standard,Active,2020-08-30
+1026,Lorenzo Ferrara,Finance,Financial Analyst,lorenzo.ferrara@company.it,Milan,Standard,Active,2022-01-12
+1027,Sara Galli,Operations,Supply Chain Analyst,sara.galli@company.it,Milan,Standard,Active,2021-11-18
+1028,Emanuele Martini,IT Support,Systems Analyst,emanuele.martini@company.it,Naples,Standard,Active,2022-04-26
+1029,Noemi Leone,Marketing,SEO Specialist,noemi.leone@company.it,Milan,Standard,Inactive,2021-06-09
+1030,Christian Longo,Engineering,Cloud Architect,christian.longo@company.it,Turin,Admin,Active,2018-10-03
+1031,Alice Gentile,Cybersecurity,Threat Intelligence Analyst,alice.gentile@company.it,Milan,Restricted,Active,2023-07-17
+1032,Jonathan Martinelli,Virtualization,VMware Admin,jonathan.martinelli@company.it,Milan,Admin,Active,2020-02-24
+1033,Irene Vitale,Finance,Treasury Analyst,irene.vitale@company.it,Milan,Restricted,Active,2022-12-05
+1034,Gabriele Serra,IT Support,Desktop Support Technician,gabriele.serra@company.it,Rome,Standard,Active,2023-05-19
+1035,Martina Coppola,HR,HR Business Partner,martina.coppola@company.it,Rome,Restricted,Active,2021-02-08
+1036,Tommaso De Santis,Engineering,QA Engineer,tommaso.desantis@company.it,Turin,Standard,Active,2022-07-21
+1037,Alessia D'Angelo,Marketing,Social Media Manager,alessia.dangelo@company.it,Milan,Standard,Active,2023-09-04
+1038,Samuele Marchetti,Operations,Warehouse Supervisor,samuele.marchetti@company.it,Milan,Standard,Suspended,2019-04-12
+1039,Chiara Bruno,Legal,Data Privacy Officer,chiara.bruno@company.it,Milan,Restricted,Active,2020-11-29
+1040,Francesco Greco,Cybersecurity,SecOps Engineer,francesco.greco@company.it,Milan,Admin,Active,2022-03-17
+1041,Veronica Rizzo,Finance,Budget Controller,veronica.rizzo@company.it,Rome,Restricted,Active,2021-09-11
+1042,Leonardo Ferrari,Engineering,AI/ML Engineer,leonardo.ferrari@company.it,Turin,Admin,Active,2024-01-22
+1043,Ludovica Conti,IT Support,Service Desk Analyst,ludovica.conti@company.it,Naples,Standard,Active,2023-11-06
+1044,Federico Mancini,Marketing,Growth Hacker,federico.mancini@company.it,Milan,Standard,Active,2022-05-30
+1045,Sofia Lombardi,Cybersecurity,Cloud Security Analyst,sofia.lombardi@company.it,Milan,Admin,Active,2023-08-14
+1046,Antonio Gallo,Operations,Facilities Manager,antonio.gallo@company.it,Milan,Standard,Active,2017-06-01
+1047,Eleonora Moretti,Human Resources,Compensation Analyst,eleonora.moretti@company.it,Rome,Restricted,Active,2021-12-13
+1048,Marco Barbieri,Engineering,Database Administrator,marco.barbieri@company.it,Turin,Admin,Active,2020-09-27
+1049,Valeria Fontana,Finance,Audit Specialist,valeria.fontana@company.it,Milan,Restricted,Active,2022-10-18
+1050,Daniele Santoro,IT Support,IT Asset Manager,daniele.santoro@company.it,Milan,Standard,Active,2023-02-09
